@@ -1,0 +1,17 @@
+# Build output
+sdf_nav_demo
+tests
+*.o
+
+# ImGui config
+imgui.ini
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
